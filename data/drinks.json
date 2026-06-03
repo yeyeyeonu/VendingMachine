@@ -1,0 +1,66 @@
+[
+  {
+    "drink_code": 1,
+    "name": "믹스커피",
+    "price": 200,
+    "stock": 10,
+    "sold_out": false,
+    "sold_out_date": null
+  },
+  {
+    "drink_code": 2,
+    "name": "고급믹스커피",
+    "price": 300,
+    "stock": 10,
+    "sold_out": false,
+    "sold_out_date": null
+  },
+  {
+    "drink_code": 3,
+    "name": "물",
+    "price": 450,
+    "stock": 10,
+    "sold_out": false,
+    "sold_out_date": null
+  },
+  {
+    "drink_code": 4,
+    "name": "캔커피",
+    "price": 500,
+    "stock": 10,
+    "sold_out": false,
+    "sold_out_date": null
+  },
+  {
+    "drink_code": 5,
+    "name": "이온음료",
+    "price": 550,
+    "stock": 10,
+    "sold_out": false,
+    "sold_out_date": null
+  },
+  {
+    "drink_code": 6,
+    "name": "고급캔커피",
+    "price": 700,
+    "stock": 10,
+    "sold_out": false,
+    "sold_out_date": null
+  },
+  {
+    "drink_code": 7,
+    "name": "탄산음료",
+    "price": 750,
+    "stock": 10,
+    "sold_out": false,
+    "sold_out_date": null
+  },
+  {
+    "drink_code": 8,
+    "name": "특화음료",
+    "price": 800,
+    "stock": 10,
+    "sold_out": false,
+    "sold_out_date": null
+  }
+]

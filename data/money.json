@@ -1,0 +1,10 @@
+{
+  "current_amount": 0,
+  "inserted_bill_total": 0,
+  "coins": {
+    "10": 10,
+    "50": 10,
+    "100": 10,
+    "500": 10
+  }
+}
